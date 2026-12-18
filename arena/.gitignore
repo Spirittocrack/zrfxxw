@@ -1,0 +1,9 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# TradingAgents upstream source — installed as a package, not vendored into this repo
+adapters/tradingagents/vendor/
+
+# Runtime state: LLM call cache, progress checkpoints, partial decisions
+adapters/tradingagents/.state/
+
+
+# (tradingagents.json is now complete — tracked by git)
